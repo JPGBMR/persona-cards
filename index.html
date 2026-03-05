@@ -1,0 +1,44 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Persona Cards</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <h1>Persona Cards</h1>
+  <p class="subtitle">Create and manage user persona cards for product design and research.</p>
+  <div class="layout">
+    <div class="panel">
+      <h2>New Persona</h2>
+      <label>Name</label>
+      <input type="text" id="pName" placeholder="Alex Johnson">
+      <label>Role / Job title</label>
+      <input type="text" id="pRole" placeholder="Product Manager">
+      <label>Age</label>
+      <input type="number" id="pAge" min="16" max="90" placeholder="34">
+      <label>Archetype</label>
+      <select id="pArchetype">
+        <option>The Achiever</option>
+        <option>The Explorer</option>
+        <option>The Pragmatist</option>
+        <option>The Skeptic</option>
+        <option>The Innovator</option>
+        <option>The Collaborator</option>
+      </select>
+      <label>Goals (comma separated)</label>
+      <input type="text" id="pGoals" placeholder="Ship fast, Reduce churn">
+      <label>Pain points (comma separated)</label>
+      <input type="text" id="pPains" placeholder="Too many tools, Slow feedback">
+      <label>Bio</label>
+      <textarea id="pBio" placeholder="Brief description of this persona…"></textarea>
+      <button id="addPersonaBtn">Add Persona</button>
+    </div>
+    <div id="cardsArea" class="cards-area">
+      <div class="empty-state">No personas yet. Create one using the form.</div>
+    </div>
+  </div>
+  <script src="script.js"></script>
+</body>
+</html>
